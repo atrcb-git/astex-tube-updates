@@ -7,10 +7,10 @@
       "https://raw.githubusercontent.com/atrcb-git/astex-tube-updates/main/astex-tube.apk"
     ]
   },
-  "32.97 r4": {
-    "versionCode": 248704,
+  "32.99 r4": {
+    "versionCode": 248904,
     "changelog": [
-      "Built from SmartTube 32.97s with ASTEX styling"
+      "Built from SmartTube 32.99s with ASTEX styling"
     ]
   }
 }
